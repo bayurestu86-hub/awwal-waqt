@@ -1,0 +1,31 @@
+# Hasil build PyInstaller (exe jauh di atas batas 100 MB GitHub, pakai Releases)
+
+dist/
+build/
+build_tmp/
+\*.spec
+
+# Virtual env & cache Python
+
+envs/
+.venv/
+venv/
+**pycache**/
+\*.pyc
+
+# Data pribadi: jangan pernah di-commit (berisi API key dan cache lokal)
+
+config*sholat.json
+cache*\*.json
+track_sholat.json
+Data Offline/
+audio/
+
+# File sementara & editor
+
+_.part
+_.tmp
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
